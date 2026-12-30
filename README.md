@@ -61,6 +61,10 @@ Developing a Python program to read authentication logs, count failed and succes
 - **ISO/IEC 27001:2022 Lead Auditor**, Mastermind Assurance (issued March 2025)
   Auditing information security management systems and leading audit teams. [Verify](https://www.credly.com/badges/bd057287-1598-4b5d-b60a-ec8e813b7ccc)
 
+- **Telstra Cybersecurity Job Simulation
+- Organization: Forage
+Skills: Incident Response, Threat Analysis, Security Operations. [view certificate](https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/M6JGAwZ52SMusMEcK/RNhbu8QnDzthwynEf_M6JGAwZ52SMusME)
+
 
 ## Career Interests
 
