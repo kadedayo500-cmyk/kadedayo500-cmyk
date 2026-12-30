@@ -58,8 +58,9 @@ Developing a Python program to read authentication logs, count failed and succes
 - SOC operations and incident investigation
 
 ## Certifications
+- **ISO/IEC 27001:2022 Lead Auditor**, Mastermind Assurance (issued March 2025)
+  Auditing information security management systems and leading audit teams. [Verify](https://www.credly.com/badges/bd057287-1598-4b5d-b60a-ec8e813b7ccc)
 
-*Only completed and verifiable certifications will be listed here.*
 
 ## Career Interests
 
