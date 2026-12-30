@@ -1,5 +1,4 @@
-# Introduction
-skills &amp; Abilities 
+
 # Hi, I'm Kingsley Adedayo 👋
 
 **Cybersecurity Analyst | SOC & Blue Team | Threat Detection | Incident Response | GRC | Cloud Security**
